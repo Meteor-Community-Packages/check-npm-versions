@@ -1,5 +1,9 @@
 # Change Log
 
+## 2.1.1 - 2026-12-12
+
+* Updated `semver` from 7.6.3 to 7.8.6.
+
 ## 1.0.3 - 2024-07-16
 * Updated dependencies
 * Replaced `forEach` loops with `for of` loops for better performance
