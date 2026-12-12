@@ -7,7 +7,7 @@ Package.describe({
   documentation: 'README.md',
 });
 
-Npm.depends({ semver: '7.6.3' });
+Npm.depends({ semver: '7.8.6' });
 
 Package.onUse(function (api) {
   api.versionsFrom(['2.8.0', '3.0.1', '3.1']);
