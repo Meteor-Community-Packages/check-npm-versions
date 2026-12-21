@@ -8,6 +8,8 @@ Enforces "peer" npm dependencies in Meteor packages.
 
 Use this package if you are writing an Meteor package that depends on a given npm package is installed at the app level of projects you are installed in.
 
+Version 3 requires Meteor 3.6 or later. For TypeScript, [configure native declarations](https://docs.meteor.com/cli/using-core-types) and run `meteor types` in your app after installing or updating the package.
+
 ## Usage
 
 If you are depending on a npm-distributed React component, you don't want to `Npm.depends()` on the npm package in your Meteor package, as this will mean a second copy of React will be shipped client-side as a sub-dependency of your package. Instead, you can do:

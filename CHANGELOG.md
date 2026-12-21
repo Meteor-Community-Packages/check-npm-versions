@@ -1,5 +1,9 @@
 # Change Log
 
+## 3.0.0
+
+- **Breaking** This release requires Meteor 3.6 or later. Run `meteor types` in your app to use the bundled TypeScript declarations. The package no longer depends on `zodern:types`.
+
 ## 1.0.3 - 2024-07-16
 * Updated dependencies
 * Replaced `forEach` loops with `for of` loops for better performance

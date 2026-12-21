@@ -34,6 +34,7 @@
     /* Skip checking node_modules types for now due to errors */
     "skipLibCheck": true
   },
+  "include": ["check-npm-versions.ts"],
   "exclude": [
     "./.meteor/**",
     "./packages/**"
